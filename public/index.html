@@ -182,7 +182,7 @@ function bindEdit(){
   try{draft=null;await db.collection('cars').doc('_config').set(d);}
   catch(e){draft=d;render();document.getElementById('er').textContent='Não foi possível guardar. Tenta outra vez.';}};
  app.querySelectorAll('[data-p]').forEach(i=>i.addEventListener('input',()=>{const n=i.dataset.n,v=n?num(i.value):i.value,bad=n&&isNaN(v);i.classList.toggle('bad',!!bad);if(!bad)sp(draft,i.dataset.p,v);}));}
-const CF=[['tel1','Telemóvel / telefone'],['tel2','Telemóvel / telefone (2)'],['tel3','Telemóvel / telefone (3)'],['email','Email'],['morada','Morada'],['horario','Horário']];
+const CF=[['tel1','Telemóvel'],['tel2','Telemóvel'],['tel3','Telemóvel'],['email','Email'],['morada','Morada'],['horario','Horário']];
 function contactosPage(){const E=!!(owner&&draft),D=E?draft:C(),t=D.contacts,has=CF.some(f=>t[f[0]]);
  app.innerHTML=`${navHtml('contactos')}<header class="hd"><h2>Contactos</h2><div class="orn">✦ ❦ ✦</div><p class="sub">Escreva-nos ou ligue: teremos todo o gosto em falar consigo</p></header>
  ${editBar('Editar contactos')}
