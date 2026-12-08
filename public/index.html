@@ -46,6 +46,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .specs dt{font:700 12px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--burg);white-space:nowrap}
 .specs i{flex:1;border-bottom:2px dotted #b9a06a;transform:translateY(-4px);min-width:12px}
 .specs dd{margin:0;text-align:right}
+.eq{max-width:640px;margin:26px auto 0;padding:10px 16px;text-align:center;font:700 12px/1.6 Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--burg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cta{text-align:center;margin:26px 0 6px;font-style:italic}.cta a{color:var(--burg);font-weight:700}
 .note{text-align:center;color:var(--mute);font-style:italic;font-size:15px}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:22px}
@@ -105,7 +106,7 @@ function list(){return Object.entries(cars).filter(([k])=>k[0]!=='_').map(([k,v]
 function home(){const A=list(),L=A;
  app.innerHTML=`${navHtml('')}<header class="hd"><div class="kick">Álbum de automóveis de coleção</div><h1>Clássicos &amp; Companhia</h1><div class="orn">✦ ❦ ✦</div><p class="sub">Fotografias e ficha técnica de cada carro</p></header>
  ${owner?'<div class="bar"><button id="add">Adicionar carro</button></div>':''}
- ${L.length||!loaded?'':'<p class="note">'+(A.length?'Nenhum carro.':owner?'Ainda não há carros. Carrega em “Adicionar carro” para começar.':'Ainda não há carros no álbum.')+'</p>'}<div class="grid">${L.map(c=>`<a class="card" href="#${c.id}"><img src="${c.photos[0]?N(c.photos[0]).t:''}" alt="${esc(c.title)}"><div><b>${esc(c.title)}</b><span>${esc(c.year)}</span></div></a>`).join('')}</div><p class="cta">Gostou de algum? <a href="#contactos">Fale connosco</a></p>`;
+ ${L.length||!loaded?'':'<p class="note">'+(A.length?'Nenhum carro.':owner?'Ainda não há carros. Carrega em “Adicionar carro” para começar.':'Ainda não há carros no álbum.')+'</p>'}<div class="grid">${L.map(c=>`<a class="card" href="#${c.id}"><img src="${c.photos[0]?N(c.photos[0]).t:''}" alt="${esc(c.title)}"><div><b>${esc(c.title)}</b><span>${esc(c.year)}</span></div></a>`).join('')}</div><p class="eq">✦ Todos os carros têm rádio com Bluetooth e sistema de corte de corrente ✦</p><p class="cta">Gostou de algum? <a href="#contactos">Fale connosco</a></p>`;
  if(owner)document.getElementById('add').onclick=()=>form(null);}
 function car(id){const c=list().find(x=>x.id===id);if(!c)return home();
  const main=c.photos.map((p,i)=>({...N(p),s:'photos',k:i-c.nb}));const top=main.slice(0,11);
@@ -117,7 +118,7 @@ function car(id){const c=list().find(x=>x.id===id);if(!c)return home();
  ${c.specs.length?`<h3 class="ft">Ficha técnica</h3><dl class="specs">${c.specs.map(s=>`<div><dt>${esc(s[0])}</dt><i></i><dd>${esc(s[1])}</dd></div>`).join('')}</dl>`:''}
  ${c.desc?`<p class="desc">${esc(c.desc)}</p>`:''}
   <div class="thumbs" id="t0">${th(top.slice(1),1)}</div>
- ${secs.map((s,j)=>`<details class="acc" data-j="${j}"><summary><span>${esc(s[0])}</span><em>${s[1].length}</em></summary><div class="thumbs"></div></details>`).join('')}<p class="cta">Gostou de algum? <a href="#contactos">Fale connosco</a></p>`;
+ ${secs.map((s,j)=>`<details class="acc" data-j="${j}"><summary><span>${esc(s[0])}</span><em>${s[1].length}</em></summary><div class="thumbs"></div></details>`).join('')}<p class="eq">✦ Todos os carros têm rádio com Bluetooth e sistema de corte de corrente ✦</p><p class="cta">Gostou de algum? <a href="#contactos">Fale connosco</a></p>`;
  const bind=(el,a)=>el.querySelectorAll('img').forEach(im=>im.onclick=()=>lightbox(a,+im.dataset.i,c));
  bind(app.querySelector('#t0'),top);const hero=app.querySelector('.hero');if(hero)hero.onclick=()=>lightbox(top,0,c);
  app.querySelectorAll('details.acc').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!d.dataset.f){d.dataset.f=1;const a=secs[+d.dataset.j][1],box=d.querySelector('.thumbs');box.innerHTML=th(a,0);bind(box,a);}}));
