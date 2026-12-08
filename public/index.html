@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clássicos &amp; Companhia</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=IM+Fell+English:ital@0;1&family=Pinyon+Script&display=swap">
+<style>
+:root{box-sizing:border-box;--ink:#2b1a12;--mute:#6d5846;--line:#c9b27d;--burg:#6e1f2f;--gold:#b8934a;--paper:#f2e6c8;color-scheme:light}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;color:var(--ink);font:400 18px/1.6 "IM Fell English",Georgia,serif;
+ background:radial-gradient(ellipse at 50% 30%,transparent 35%,rgba(0,0,0,.55) 100%) fixed,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.62'%3E%3Cstop offset='0' stop-color='%237a2638'/%3E%3Cstop offset='1' stop-color='%232a0d16'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' fill='url(%23g)'/%3E%3Cpath d='M32 0L0 32l32 32 32-32z' fill='none' stroke='%23180710' stroke-width='1.8'/%3E%3Cg fill='%23dcb86d' stroke='%238a6a2c' stroke-width='.6'%3E%3Ccircle cx='32' cy='0' r='2.4'/%3E%3Ccircle cx='32' cy='64' r='2.4'/%3E%3Ccircle cx='0' cy='32' r='2.4'/%3E%3Ccircle cx='64' cy='32' r='2.4'/%3E%3C/g%3E%3C/svg%3E") #3a1019;
+ padding:calc(18px + env(safe-area-inset-top,0px)) 12px calc(24px + env(safe-area-inset-bottom,0px))}
+main{max-width:1000px;margin:0 auto;padding:30px 22px 44px;position:relative;
+ background:radial-gradient(ellipse at 15% 8%,rgba(190,140,60,.22),transparent 45%),radial-gradient(ellipse at 92% 94%,rgba(110,70,25,.26),transparent 50%),var(--paper);
+ border:4px double var(--gold);border-radius:3px;box-shadow:0 0 0 7px #2a0d16,0 0 0 9px var(--gold),0 24px 50px rgba(0,0,0,.6)}
+.hd{text-align:center;margin-bottom:26px}
+.kick{font:700 12px Cinzel,serif;letter-spacing:.38em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{margin:0}
+h1{font:900 clamp(32px,8.2vw,66px)/1.05 "Cinzel Decorative",Georgia,serif;color:var(--burg);margin:12px 0 4px;text-shadow:0 1px 0 #f8ebc4,2px 3px 0 rgba(184,147,74,.45)}
+h2{font:900 clamp(26px,6vw,44px)/1.1 "Cinzel Decorative",Georgia,serif;color:var(--burg);text-shadow:0 1px 0 #f8ebc4}
+h3.ft{font:700 14px Cinzel,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--burg);text-align:center;margin:26px 0 8px}
+.orn{color:var(--gold);letter-spacing:.7em;font-size:15px}
+.sub{font:400 clamp(22px,4vw,30px)/1.2 "Pinyon Script",cursive;color:var(--burg);margin:2px 0 8px}
+a{color:var(--burg)}
+.back{font:700 13px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;margin:0 0 14px}
+button{font:700 13px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;border:1px solid #7a5a22;border-radius:3px;padding:11px 18px;background:linear-gradient(#ecd08a,#b38a3d);color:#2b1208;cursor:pointer;box-shadow:0 2px 0 #7a5a22,inset 0 1px 0 #fbe9b4}
+button:active{transform:translateY(1px);box-shadow:0 1px 0 #7a5a22}
+button.ghost{background:transparent;color:var(--burg);border-color:var(--burg);box-shadow:none}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--burg);outline-offset:2px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:30px 24px;padding:8px}
+.card{position:relative;display:block;text-decoration:none;background:#fbf4de;border:1px solid var(--line);padding:12px 12px 6px;
+ box-shadow:0 8px 16px rgba(40,15,10,.35),inset 0 0 0 1px #fff9;transform:rotate(-1.2deg);transition:transform .25s,box-shadow .25s}
+.card:nth-child(even){transform:rotate(1.1deg)}.card:nth-child(3n){transform:rotate(-.4deg)}
+.card:hover{transform:rotate(0) translateY(-5px) scale(1.02);box-shadow:0 16px 26px rgba(40,15,10,.45)}
+.card:before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:24px;margin-left:-42px;transform:rotate(-3deg);background:rgba(226,205,150,.72);border:1px solid rgba(160,130,60,.35)}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #cdbb8c;filter:sepia(.25) contrast(1.05)}
+.card div{padding:10px 4px 8px;text-align:center}
+.card b{display:block;font:400 30px/1.05 "Pinyon Script",cursive;color:var(--burg)}
+.card span{font:700 12px Cinzel,serif;letter-spacing:.25em;color:var(--mute)}
+.hero{display:block;width:100%;max-height:72vh;object-fit:cover;margin:16px 0;padding:10px;background:#fbf4de;border:1px solid var(--line);box-shadow:0 10px 22px rgba(40,15,10,.4);filter:sepia(.18) contrast(1.04)}
+.specs{margin:0 auto;max-width:640px;padding:8px 22px;background:#fbf4de;border:3px double var(--gold)}
+.specs div{display:flex;gap:10px;align-items:baseline;padding:8px 0}
+.specs dt{font:700 12px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--burg);white-space:nowrap}
+.specs i{flex:1;border-bottom:2px dotted #b9a06a;transform:translateY(-4px);min-width:12px}
+.specs dd{margin:0;text-align:right}
+.cta{text-align:center;margin:26px 0 6px;font-style:italic}.cta a{color:var(--burg);font-weight:700}
+.note{text-align:center;color:var(--mute);font-style:italic;font-size:15px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:22px}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;cursor:pointer;display:block;padding:6px;background:#fbf4de;border:1px solid var(--line);box-shadow:0 4px 9px rgba(40,15,10,.35);filter:sepia(.2);transform:rotate(-1.5deg);transition:transform .2s,filter .2s}
+.thumbs img:nth-child(even){transform:rotate(1.4deg)}
+.thumbs img:hover{transform:scale(1.06) rotate(0);filter:none}
+.lb{position:fixed;inset:0;background:rgba(26,6,12,.95);display:flex;align-items:center;justify-content:center;z-index:9;padding:env(safe-area-inset-top,0px) 10px env(safe-area-inset-bottom,0px)}
+.lb img{max-width:100%;max-height:80vh;padding:8px;background:#fbf4de;box-shadow:0 0 0 2px var(--gold),0 20px 50px #000}
+.lb .c{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+dialog{width:min(520px,94vw);border:4px double var(--gold);border-radius:3px;background:var(--paper);color:var(--ink);padding:22px}
+dialog::backdrop{background:rgba(26,6,12,.75)}
+dialog h2{text-align:center}
+label{display:block;font:700 12px Cinzel,serif;letter-spacing:.15em;text-transform:uppercase;color:var(--burg);margin:14px 0 4px}
+input,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:2px;background:#fffaf0;color:var(--ink)}
+textarea{min-height:130px}
+.err{color:#9b1c1c;min-height:1.4em}
+#auth{max-width:1000px;margin:0 auto 12px;text-align:right;color:#f2e6c8;font-size:15px}#auth button{padding:8px 14px}
+@media(max-width:560px){main{padding:24px 12px 32px}.specs{padding:6px 12px}}
+.acc{margin:18px 0 0;border:3px double var(--gold);background:#fbf4de}
+.acc summary{list-style:none;cursor:pointer;padding:15px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 14px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--burg)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:hover{background:#f3e7c4}
+.acc summary em{margin-left:auto;font:400 15px "IM Fell English",serif;letter-spacing:0;color:var(--mute)}
+.acc summary:after{content:"＋";font-size:18px}
+.acc[open] summary:after{content:"－"}
+.acc .thumbs{padding:4px 16px 20px;margin-top:0}
+.hero{cursor:pointer}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.mg figure{margin:0}.mg img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--line);display:block}
+.mg select{width:100%;font:13px sans-serif;padding:3px;margin-top:2px}
+dialog{max-height:90vh;overflow:auto}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 22px}
+.tab{background:transparent;color:var(--burg);border:1px solid var(--burg);box-shadow:none}
+.tab.on{background:var(--burg);color:#f2e6c8}
+.desc{max-width:640px;margin:20px auto 0;text-align:center;white-space:pre-line;font-style:italic}
+label.ck{display:flex;gap:8px;align-items:center;font:400 16px "IM Fell English",serif;letter-spacing:0;text-transform:none;color:var(--ink);margin:6px 0}
+label.ck input{width:auto}
+.nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:0 0 22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.nav a{font:700 13px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--burg);padding:8px 14px;border:1px solid transparent}
+.nav a.on{background:var(--burg);color:#f2e6c8;border-color:var(--burg)}
+select{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:2px;background:#fffaf0;color:var(--ink)}
+input.bad{border-color:#9b1c1c;background:#fbe9e9}
+.specs dt{white-space:normal}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+let cars={},loaded=false,owner=false,db=null,assets=null,view='';
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const N=p=>typeof p==='string'?{u:p,t:p}:p;
+const GR=(s,a)=>(a||[]).map((p,i)=>({...N(p),s,k:i}));
+function list(){return Object.entries(cars).filter(([k])=>k[0]!=='_').map(([k,v])=>({id:k,photos:[],specs:[],nb:0,...v})).sort((a,b)=>(a.created||0)-(b.created||0));}
+function home(){const A=list(),L=A;
+ app.innerHTML=`${navHtml('')}<header class="hd"><div class="kick">Álbum de automóveis de coleção</div><h1>Clássicos &amp; Companhia</h1><div class="orn">✦ ❦ ✦</div><p class="sub">Fotografias e ficha técnica de cada carro</p></header>
+ ${owner?'<div class="bar"><button id="add">Adicionar carro</button></div>':''}
+ ${L.length||!loaded?'':'<p class="note">'+(A.length?'Nenhum carro.':owner?'Ainda não há carros. Carrega em “Adicionar carro” para começar.':'Ainda não há carros no álbum.')+'</p>'}<div class="grid">${L.map(c=>`<a class="card" href="#${c.id}"><img src="${c.photos[0]?N(c.photos[0]).t:''}" alt="${esc(c.title)}"><div><b>${esc(c.title)}</b><span>${esc(c.year)}</span></div></a>`).join('')}</div><p class="cta">Gostou de algum? <a href="#contactos">Fale connosco</a></p>`;
+ if(owner)document.getElementById('add').onclick=()=>form(null);}
+function car(id){const c=list().find(x=>x.id===id);if(!c)return home();
+ const main=c.photos.map((p,i)=>({...N(p),s:'photos',k:i-c.nb}));const top=main.slice(0,11);
+ const secs=[['Mais fotos',[...main.slice(11),...GR('mais',c.mais)]],['Fotos do Motor e Reconstrução',GR('motor',c.motor)],['Interior e Bagageira',GR('interior',c.interior)]].filter(s=>s[1].length);
+ const th=(a,off)=>a.map((p,i)=>`<img loading="lazy" src="${p.t}" data-i="${i+off}" alt="Foto ${i+off+1} de ${esc(c.title)}">`).join('');
+ app.innerHTML=`${navHtml('')}<p><a class="back" href="#">← Todos os carros</a></p><header class="hd"><h2>${esc(c.title)}</h2><div class="orn">✦ ❦ ✦</div><p class="sub">${esc(c.year)}</p></header>
+ ${owner?`<div class="bar"><button id="ed">Editar dados e fotos</button><button class="ghost" id="del">Apagar carro</button></div>`:''}
+ ${top[0]?`<img class="hero" src="${top[0].u}" data-i="0" alt="">`:''}
+ ${c.specs.length?`<h3 class="ft">Ficha técnica</h3><dl class="specs">${c.specs.map(s=>`<div><dt>${esc(s[0])}</dt><i></i><dd>${esc(s[1])}</dd></div>`).join('')}</dl>`:''}
+ ${c.desc?`<p class="desc">${esc(c.desc)}</p>`:''}
+  <div class="thumbs" id="t0">${th(top.slice(1),1)}</div>
+ ${secs.map((s,j)=>`<details class="acc" data-j="${j}"><summary><span>${esc(s[0])}</span><em>${s[1].length}</em></summary><div class="thumbs"></div></details>`).join('')}<p class="cta">Gostou de algum? <a href="#contactos">Fale connosco</a></p>`;
+ const bind=(el,a)=>el.querySelectorAll('img').forEach(im=>im.onclick=()=>lightbox(a,+im.dataset.i,c));
+ bind(app.querySelector('#t0'),top);const hero=app.querySelector('.hero');if(hero)hero.onclick=()=>lightbox(top,0,c);
+ app.querySelectorAll('details.acc').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!d.dataset.f){d.dataset.f=1;const a=secs[+d.dataset.j][1],box=d.querySelector('.thumbs');box.innerHTML=th(a,0);bind(box,a);}}));
+ if(owner){document.getElementById('ed').onclick=()=>form(c);const d=document.getElementById('del');if(d)d.onclick=async()=>{if(confirm('Apagar este carro e as suas fotos do álbum?')){await db.collection('cars').doc(id).delete();location.hash='';}};}}
+function lightbox(a,i,c){const o=document.createElement('div');o.className='lb';
+ const show=()=>{const it=a[i];
+  o.innerHTML=`<img src="${it.u}" alt=""><div class="c"><button data-a="p">←</button><button data-a="n">→</button>${owner&&it.k>=0?'<button data-a="x">Remover foto</button>':''}<button data-a="c">Fechar</button></div>`;
+  o.querySelectorAll('button').forEach(b=>b.onclick=async e=>{e.stopPropagation();const x=b.dataset.a;
+   if(x==='p')i=(i+a.length-1)%a.length;if(x==='n')i=(i+1)%a.length;
+   if(x==='c')return o.remove();
+   if(x==='x'){const arr=(cars[c.id][it.s]||[]).filter((_,j)=>j!==it.k);await db.collection('cars').doc(c.id).update({[it.s]:arr});return o.remove();}
+   show();});};
+ o.onclick=e=>{if(e.target===o)o.remove()};document.body.append(o);show();}
+async function shrink(f,m,q){const b=await createImageBitmap(f);const s=Math.min(1,m/Math.max(b.width,b.height));
+ const c=document.createElement('canvas');c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);
+ c.getContext('2d').drawImage(b,0,0,c.width,c.height);return new Promise(r=>c.toBlob(r,'image/jpeg',q));}
+async function up(f){const u=await assets.upload(await shrink(f,1600,.82));const t=await assets.upload(await shrink(f,420,.72));return{u:u.url,t:t.url};}
+const FS=[['photos','Fotos principais (a 1.ª fica grande e as 10 seguintes aparecem logo)','Principais'],['mais','Mais fotos','Mais fotos'],['motor','Fotos do Motor e Reconstrução','Motor e Reconstrução'],['interior','Interior e Bagageira','Interior e Bagageira']];
+function form(c){const d=document.createElement('dialog');const old=c?(cars[c.id]||{}):{};
+ const txt=c?c.specs.map(s=>s[0]+': '+s[1]).join('\n'):'Motor: \nTransmissão: \nCor: \nInterior: \nCapota: \nOrigem: ';
+ const mg=FS.map(f=>{const a=old[f[0]]||[];if(!a.length)return'';return `<label>${f[2]} (${a.length})</label><div class="mg">${a.map((p,j)=>`<figure><img src="${N(p).t}" alt=""><select data-k="${f[0]}" data-j="${j}"><option value="keep">Manter</option>${j?'<option value="first">★ Passar para o início</option>':''}${FS.filter(x=>x[0]!==f[0]).map(x=>`<option value="to:${x[0]}">→ ${x[2]}</option>`).join('')}<option value="del">✕ Remover</option></select></figure>`).join('')}</div>`}).join('');
+  d.innerHTML=`<h2 style="font-size:26px">${c?'Editar carro':'Novo carro'}</h2>
+ <label for="t">Marca e modelo</label><input id="t" value="${esc(c?c.title:'')}">
+ <label for="y">Ano</label><input id="y" value="${esc(c?c.year:'')}">
+ <label for="s">Ficha técnica (uma linha por item, assim: Motor: V8)</label><textarea id="s">${esc(txt)}</textarea>
+ <label for="d">Descrição (pequeno texto sobre o carro)</label><textarea id="d" style="min-height:90px">${esc(old.desc||'')}</textarea>
+ ${mg}
+ ${FS.map(f=>`<label for="f-${f[0]}">Adicionar: ${f[1]}</label><input id="f-${f[0]}" type="file" accept="image/*" multiple>`).join('')}
+ <p class="err" id="e"></p><div class="bar"><button id="ok">Guardar</button><button class="ghost" id="no">Cancelar</button></div>`;
+ document.body.append(d);d.showModal();
+ d.querySelector('#no').onclick=()=>d.remove();
+  d.querySelector('#ok').onclick=async()=>{const e=d.querySelector('#e'),ok=d.querySelector('#ok');
+  const title=d.querySelector('#t').value.trim();if(!title){e.textContent='Escreve a marca e o modelo.';return;}
+  ok.disabled=true;e.textContent='A guardar…';
+  try{const specs=d.querySelector('#s').value.split('\n').map(l=>{const k=l.indexOf(':');return k<1?null:[l.slice(0,k).trim(),l.slice(k+1).trim()]}).filter(s=>s&&s[1]);
+   const id=c?c.id:'c'+Date.now().toString(36);const data={...old,title,year:d.querySelector('#y').value.trim(),specs,desc:d.querySelector('#d').value.trim(),cats:undefined,created:old.created||Date.now()};
+   const fr={},ke={},mv={};FS.forEach(f=>{fr[f[0]]=[];ke[f[0]]=[];mv[f[0]]=[];});
+   FS.forEach(f=>(old[f[0]]||[]).forEach((p,j)=>{const s=d.querySelector(`select[data-k="${f[0]}"][data-j="${j}"]`),v=s?s.value:'keep';
+    if(v==='del')return;if(v==='first')fr[f[0]].push(p);else if(v.startsWith('to:'))mv[v.slice(3)].push(p);else ke[f[0]].push(p);}));
+   for(const f of FS){const arr=[...fr[f[0]],...ke[f[0]],...mv[f[0]]];const fl=d.querySelector('#f-'+f[0]).files;
+    for(let n=0;n<fl.length;n++){e.textContent=`A enviar ${f[2]}: ${n+1}/${fl.length}…`;arr.push(await up(fl[n]));}
+    data[f[0]]=arr;}
+   await db.collection('cars').doc(id).set(data);d.remove();render();if(!c)location.hash=id;}
+  catch(x){e.textContent='Não foi possível guardar. Tenta outra vez.';ok.disabled=false;}};}
+const DEF={contacts:{tel1:'926 404 936',tel2:'961 380 303',tel3:'',email:'geralclassicosecompanhia@gmail.com',morada:'',horario:''}};
+let draft=null;
+const gp=(o,p)=>p.split('.').reduce((a,k)=>a?.[k],o),sp=(o,p,v)=>{const ks=p.split('.'),l=ks.pop();ks.reduce((a,k)=>a[k],o)[l]=v;};
+const num=v=>{const n=Number(String(v).trim().replace(',','.'));return String(v).trim()!==''&&isFinite(n)?n:NaN;};
+// só os contactos ficam na configuração (o que já estava guardado é apagado no próximo Guardar)
+const C=()=>{const g=(cars._config||{}).contacts||{},c={...DEF.contacts};for(const k in c)if(g[k])c[k]=g[k];for(const k in g)if(!(k in c))c[k]=g[k];return{contacts:c};};
+const NAV=[['','Carros'],['contactos','Contactos']];
+const navHtml=a=>`<nav class="nav">${NAV.map(n=>`<a href="#${n[0]}"${n[0]===a?' class="on"':''}>${n[1]}</a>`).join('')}</nav>`;
+const editBar=l=>owner?(draft?'<div class="bar"><button id="sv">Guardar</button><button class="ghost" id="cn">Cancelar</button></div><p class="err" id="er"></p>':`<div class="bar"><button id="ed">${l}</button></div>`):'';
+const I=(p,l,n)=>`<label for="f-${p}">${l}</label><input id="f-${p}" data-p="${p}"${n?' data-n="1" inputmode="decimal"':''} value="${esc(gp(draft,p))}">`;
+const T=(p,l)=>`<label for="f-${p}">${l}</label><textarea id="f-${p}" data-p="${p}" style="min-height:70px">${esc(gp(draft,p))}</textarea>`;
+function bindEdit(){
+ const ed=document.getElementById('ed');if(ed)ed.onclick=()=>{draft=structuredClone(C());render();};
+ const cn=document.getElementById('cn');if(cn)cn.onclick=()=>{draft=null;render();};
+ const sv=document.getElementById('sv');if(sv)sv.onclick=async()=>{const er=document.getElementById('er');
+  if(app.querySelector('.bad')){er.textContent='Corrige os valores a vermelho (só números).';return;}
+  const d=draft;sv.disabled=true;er.textContent='A guardar…';
+  try{draft=null;await db.collection('cars').doc('_config').set(d);}
+  catch(e){draft=d;render();document.getElementById('er').textContent='Não foi possível guardar. Tenta outra vez.';}};
+ app.querySelectorAll('[data-p]').forEach(i=>i.addEventListener('input',()=>{const n=i.dataset.n,v=n?num(i.value):i.value,bad=n&&isNaN(v);i.classList.toggle('bad',!!bad);if(!bad)sp(draft,i.dataset.p,v);}));}
+const CF=[['tel1','Telemóvel / telefone'],['tel2','Telemóvel / telefone (2)'],['tel3','Telemóvel / telefone (3)'],['email','Email'],['morada','Morada'],['horario','Horário']];
+function contactosPage(){const E=!!(owner&&draft),D=E?draft:C(),t=D.contacts,has=CF.some(f=>t[f[0]]);
+ app.innerHTML=`${navHtml('contactos')}<header class="hd"><h2>Contactos</h2><div class="orn">✦ ❦ ✦</div><p class="sub">Escreva-nos ou ligue: teremos todo o gosto em falar consigo</p></header>
+ ${editBar('Editar contactos')}
+ ${E?CF.map(f=>I(`contacts.${f[0]}`,f[1])).join(''):has?`<dl class="specs">${CF.filter(f=>t[f[0]]).map(f=>{const v=String(t[f[0]]);const x=f[0]==='email'?`<a href="mailto:${esc(v)}">${esc(v)}</a>`:f[0].startsWith('tel')?`<a href="tel:${esc(v.replace(/[^+\d]/g,''))}">${esc(v)}</a>`:esc(v);return `<div><dt>${f[1]}</dt><i></i><dd>${x}</dd></div>`;}).join('')}</dl>`:`<p class="note">${owner?'Carrega em “Editar contactos” para adicionar os telefones e o email.':'Os contactos vão ser adicionados em breve.'}</p>`}`;
+ bindEdit();}
+const RT={contactos:contactosPage};
+function render(){const id=location.hash.slice(1);RT.hasOwnProperty(id)?RT[id]():id?car(id):home();}
+addEventListener('hashchange',()=>{draft=null;render();});render();
+const SB_URL='https://jovchkntftzjqtbqetzj.supabase.co',SB_KEY='sb_publishable_8WlWpT5bOm6ZkFH5I-Os2w_1SoADVt8';
+const bar=document.createElement('div');bar.id='auth';app.before(bar);let sb;try{sb=supabase.createClient(SB_URL,SB_KEY,{auth:{flowType:'pkce'}});}catch(e){bar.textContent='Erro ao ligar ao Supabase: '+e.message;}
+const tbl=()=>sb.from('cars');
+async function load(){const{data,error}=await tbl().select('id,data');if(error)bar.textContent='Erro na base de dados: '+error.message;loaded=true;cars={};(data||[]).forEach(r=>cars[r.id]=r.data);if(!document.querySelector('dialog'))render();}
+db={collection:()=>({doc:id=>({
+ set:async d=>{const{error}=await tbl().upsert({id,data:d});if(error)throw error;await load();},
+ update:async p=>{const{error}=await tbl().upsert({id,data:{...(cars[id]||{}),...p}});if(error)throw error;await load();},
+ delete:async()=>{const{error}=await tbl().delete().eq('id',id);if(error)throw error;await load();}})})};
+assets={upload:async b=>{const n=Date.now()+'-'+Math.random().toString(36).slice(2)+'.jpg';
+ const{error}=await sb.storage.from('fotos').upload(n,b,{contentType:'image/jpeg'});if(error)throw error;
+ return{url:sb.storage.from('fotos').getPublicUrl(n).data.publicUrl};}};
+async function auth(){if(!sb)return;try{const{data:{session}}=await sb.auth.getSession();owner=false;
+ if(session){if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+  const{data}=await sb.from('editors').select('email').eq('email',session.user.email);owner=!!(data&&data.length);}
+ const a=document.getElementById('auth');
+ a.innerHTML=session?`<span>${esc(session.user.email)}${owner?'':' (sem permissão para editar)'}</span> <button id="lo">Sair</button>`:'<button id="li">Entrar para editar</button>';
+ const li=document.getElementById('li'),lo=document.getElementById('lo');
+ if(li)li.onclick=async()=>{const email=(prompt('O teu email:')||'').trim().toLowerCase();if(!email)return;
+  const{error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname}});
+  alert(error?'Não foi possível enviar o link: '+error.message:'Enviámos um link para o teu email. Abre-o neste mesmo browser.');};
+ if(lo)lo.onclick=()=>sb.auth.signOut();
+ render();}catch(e){bar.textContent='Erro: '+(e.message||e);}}
+if(sb){sb.auth.onAuthStateChange(()=>setTimeout(auth,0));load();auth();}
+</script>
+</body>
+</html>
